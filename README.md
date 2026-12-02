@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:01/12/26
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,38 +11,28 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360, create a new design and set the units to millimetres (mm).
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2. Create a vertical sketch plane and draw the half-sectional profile of the glass bowl using the given outer diameter of Ø2.42 mm.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Create the curved bowl profile using an inner and outer curved surface with a radius of R1.2 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+4. Use the Revolve tool and rotate the bowl profile through 360° around the central axis to form the hollow bowl.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Create the stem by sketching a narrow vertical rectangular profile below the bowl and revolve it around the central axis.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+6. Maintain the overall height of the glass as 2.56 mm according to the given drawing.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Create the circular bottom base using a sketch with an outer diameter of Ø2.73 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+8. Use the Revolve tool to form the circular base and maintain the specified base profile dimensions.
 
-7.Use extrude option to convert 3D model from sketch
+9. Join the bowl, stem and base together. Apply the required fillets and check the alignment of all three sections.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
-
-## OUTPUT:
-
+10. Save the completed model and generate the front, top, side and isometric views using the Drawing workspace.
+    
+<img width="840" height="680" alt="4 2 sktech" src="https://github.com/user-attachments/assets/8106cabd-cd4c-451c-8c57-e0e7dc677635" />
+<img width="1002" height="707" alt="4 2 a3" src="https://github.com/user-attachments/assets/11a0a72c-a792-4ebd-9443-444f862729a9" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
